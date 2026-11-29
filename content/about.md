@@ -11,10 +11,10 @@ Hi, I'm **Ubaid Shaikh** - a software engineer specializing in cloud infrastruct
 
 ## Experience
 
-#### Software Engineer @ Abnormal Security *(May 2024 - Present)*
+#### Software Engineer @ Abnormal AI *(May 2024 - Present)*
 Working on observability infrastructure, GovCloud deployment, and monitoring tools using Python, Kubernetes, and AWS.
 
-#### Software Developer @ GSI Technologies *(July 2022 - May 2024)*
+#### Software Developer @ GSI Technology *(July 2022 - May 2024)*
 Advanced LPython and LFortran compiler ecosystem, developed WebAssembly backends and enhanced CPython integration
 
 #### Student Developer @ Google Summer of Code 2022 *(May - Aug 2022)*
