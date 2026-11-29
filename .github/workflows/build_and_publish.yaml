@@ -47,10 +47,11 @@ jobs:
       - name: Setup Pages
         id: pages
         uses: actions/configure-pages@v5
+      # The theme is pinned to the commit recorded in themes/PaperMod. Newer
+      # PaperMod releases need a newer Hugo than HUGO_VERSION above, so update
+      # both together when moving the theme forward.
       - name: Get Theme
         run: git submodule update --init --recursive
-      - name: Update theme to Latest commit
-        run: git submodule update --remote --merge
       - name: Build with Hugo
         run: |
           hugo \
