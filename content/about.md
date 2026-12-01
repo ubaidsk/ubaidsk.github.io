@@ -39,6 +39,6 @@ CGPA: 9.14
 
 - **GitHub**: [@ubaidsk](https://github.com/ubaidsk)
 - **LinkedIn**: [linkedin.com/in/ubaidsk](https://linkedin.com/in/ubaidsk)
-- **Email**: [contact@ubaid.dev](mailto:contact@ubaid.dev)
+- **Contact**: [Contact form](https://forms.gle/fwX5sPDsV7bWhbWJ6)
 
 ---

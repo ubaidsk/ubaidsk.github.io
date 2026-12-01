@@ -102,8 +102,8 @@ params:
       title: Docker Hub
       url: "https://hub.docker.com/u/ubaidsk"
     - name: email
-      title: Email
-      url: "mailto:contact@ubaid.dev"
+      title: Contact
+      url: "https://forms.gle/fwX5sPDsV7bWhbWJ6"
 
   editPost:
     URL: "https://github.com/ubaidsk/blog/tree/main/content"
